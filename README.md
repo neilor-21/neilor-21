@@ -100,7 +100,15 @@ Synced automatically from [`chillcode`](https://github.com/neilor-21/chillcode) 
 | # | Problem | Status |
 |---|---------|--------|
 | 9 | [Palindrome Number](https://github.com/neilor-21/chillcode/tree/main/9-palindrome-number) | ✅ Cleared |
-| 26 | [Remove Duplicates from Sorted Array](https://github.com/neilor-21/chillcode/tree/main/26-remove-duplicates-from-sorted-array) | ✅ Cleared |
+| 26 | [Remove Duplicates From Sorted Array](https://github.com/neilor-21/chillcode/tree/main/26-remove-duplicates-from-sorted-array) | ✅ Cleared |
+| 169 | [Majority Element](https://github.com/neilor-21/chillcode/tree/main/169-majority-element) | ✅ Cleared |
+| 268 | [Missing Number](https://github.com/neilor-21/chillcode/tree/main/268-missing-number) | ✅ Cleared |
+| 283 | [Move Zeroes](https://github.com/neilor-21/chillcode/tree/main/283-move-zeroes) | ✅ Cleared |
+| 392 | [Is Subsequence](https://github.com/neilor-21/chillcode/tree/main/392-is-subsequence) | ✅ Cleared |
+| 448 | [Find All Numbers Disappeared In An Array](https://github.com/neilor-21/chillcode/tree/main/448-find-all-numbers-disappeared-in-an-array) | ✅ Cleared |
+| 643 | [Maximum Average Subarray I](https://github.com/neilor-21/chillcode/tree/main/643-maximum-average-subarray-i) | ✅ Cleared |
+| 874 | [Backspace String Compare](https://github.com/neilor-21/chillcode/tree/main/874-backspace-string-compare) | ✅ Cleared |
+| 1019 | [Squares Of A Sorted Array](https://github.com/neilor-21/chillcode/tree/main/1019-squares-of-a-sorted-array) | ✅ Cleared |
 <!-- LEETCODE:END -->
 
 <sub>Dungeon progress: early floors. Loot is honest.</sub>
